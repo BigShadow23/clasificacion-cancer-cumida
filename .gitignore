@@ -1,0 +1,20 @@
+# Datos
+/data/*.csv
+/data/*.zip
+
+# Resultados generados
+/outputs/*.csv
+/outputs/*.txt
+/figures/*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Entornos
+.venv/
+venv/
+env/
